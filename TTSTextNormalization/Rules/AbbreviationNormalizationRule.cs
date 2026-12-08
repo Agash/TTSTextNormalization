@@ -94,8 +94,8 @@ public sealed partial class AbbreviationNormalizationRule : ITextNormalizationRu
 
         if (options.ReplaceDefaultAbbreviations)
         {
-            _effectiveAbbreviations =
-                options.CustomAbbreviations ?? FrozenDictionary<string, string>.Empty;
+            _effectiveAbbreviations = options.CustomAbbreviations
+                ?? FrozenDictionary<string, string>.Empty;
         }
         else
         {
