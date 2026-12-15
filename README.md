@@ -9,7 +9,7 @@
 ## Targets
 
 - `net11.0`
-- `net10.0` (primary)
+- `net10.0`
 
 ## Install
 
