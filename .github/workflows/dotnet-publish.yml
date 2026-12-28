@@ -43,7 +43,7 @@ jobs:
             9.x
 
       - name: Restore Dependencies
-        run: dotnet restore TTSTextNormalization.sln
+        run: dotnet restore TTSTextNormalization.slnx
 
       - name: Check formatting
         run: |
@@ -51,12 +51,12 @@ jobs:
           dotnet csharpier check .
 
       - name: Build Solution
-        run: dotnet build TTSTextNormalization.sln --configuration Release --no-restore
+        run: dotnet build TTSTextNormalization.slnx --configuration Release --no-restore
 
       - name: Run tests
         # Every target framework, not a hand-picked one. The project multi-targets net10.0 and net11.0;
         # both are tested.
-        run: dotnet test --project ${{ github.workspace }}/TTSTextNormalization.Tests/TTSTextNormalization.Tests.csproj --configuration Release --no-build -- --coverage --coverage-settings coverage.settings.xml --coverage-output-format cobertura --coverage-output coverage.cobertura.xml
+        run: dotnet test --project ${{ github.workspace }}/tests/TTSTextNormalization.Tests/TTSTextNormalization.Tests.csproj --configuration Release --no-build -- --coverage --coverage-settings coverage.settings.xml --coverage-output-format cobertura --coverage-output coverage.cobertura.xml
 
       - name: Summarize coverage
         # Renders the cobertura totals into the run summary. Uploading the raw XML alone means nobody
@@ -109,7 +109,7 @@ jobs:
           path: '**/coverage.cobertura.xml'
 
       - name: Pack Library
-        run: dotnet pack TTSTextNormalization/TTSTextNormalization.csproj --configuration Release --no-build --output ${{ env.NuGetDirectory }}
+        run: dotnet pack src/TTSTextNormalization/TTSTextNormalization.csproj --configuration Release --no-build --output ${{ env.NuGetDirectory }}
 
       - name: Attest build provenance
         # Records, in a signed statement GitHub hosts, which workflow and which commit produced these

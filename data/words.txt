@@ -1,0 +1,331 @@
+# Words CLDR does not have, one per line: language | kind | key | words.
+# "link" is said for a web address and "dot" between the numbers of a version (1.2.3). "minor" names the hundredth of a
+# currency (one | several), and "feminine" lists the currencies counted in the feminine ("eine Krone").
+# "percent" is said for the sign where CLDR only repeats it. "millions" puts a word between a round million and a currency,
+# with another form before a vowel. "abbreviation" is what a chat abbreviation stands for.
+
+en | link | url | link
+de | link | url | Link
+es | link | url | enlace
+fr | link | url | lien
+pt | link | url | link
+it | link | url | link
+nl | link | url | link
+sv | link | url | länk
+da | link | url | link
+no | link | url | lenke
+fi | link | url | linkki
+pl | link | url | link
+cs | link | url | odkaz
+sk | link | url | odkaz
+hu | link | url | link
+ro | link | url | link
+tr | link | url | bağlantı
+ru | link | url | ссылка
+uk | link | url | посилання
+bg | link | url | връзка
+el | link | url | σύνδεσμος
+ja | link | url | リンク
+ko | link | url | 링크
+zh | link | url | 链接
+vi | link | url | liên kết
+id | link | url | tautan
+th | link | url | ลิงก์
+ar | link | url | رابط
+he | link | url | קישור
+hi | link | url | लिंक
+zh-Hant | link | url | 連結
+
+en | minor | DZD | santeem | santeems
+en | minor | BIF | centime | centimes
+en | minor | EGP | piastre | piastres
+en | minor | ETB | santim
+en | minor | GHS | pesewa | pesewas
+en | minor | KES | cent | cents
+en | minor | MAD | centime | centimes
+en | minor | MUR | cent | cents
+en | minor | NGN | kobo
+en | minor | TND | millime | millimes
+en | minor | TZS | cent | cents
+en | minor | UGX | cent | cents
+en | minor | XOF | centime | centimes
+en | minor | ZAR | cent | cents
+en | minor | AFN | pul | puls
+en | minor | AMD | luma
+en | minor | AZN | qəpik | qəpiks
+en | minor | BDT | poisha
+en | minor | BND | sen
+en | minor | CNY | fen
+en | minor | GEL | tetri
+en | minor | HKD | cent | cents
+en | minor | IDR | sen
+en | minor | INR | paisa | paise
+en | minor | IQD | fils
+en | minor | JPY | sen
+en | minor | KHR | sen
+en | minor | KGS | tyiyn | tyiyns
+en | minor | KRW | jeon
+en | minor | KZT | tiyn
+en | minor | LAK | att
+en | minor | LKR | cent | cents
+en | minor | MNT | möngö
+en | minor | MYR | sen
+en | minor | NPR | paisa | paise
+en | minor | PHP | sentimo
+en | minor | PKR | paisa
+en | minor | RUB | kopek | kopeks
+en | minor | SGD | cent | cents
+en | minor | THB | satang
+en | minor | TWD | cent | cents
+en | minor | UZS | tiyin
+en | minor | VND | hao
+en | minor | ALL | qindarkë | qindarka
+en | minor | BAM | fening | feninga
+en | minor | BGN | stotinka | stotinki
+en | minor | BYN | kopek | kopeks
+en | minor | CHF | rappen
+en | minor | CZK | haler | haleru
+en | minor | DKK | øre
+en | minor | EUR | cent | cents
+en | minor | GBP | penny | pence
+en | minor | HUF | fillér
+en | minor | ISK | eyrir | aurar
+en | minor | MDL | ban | bani
+en | minor | MKD | deni
+en | minor | NOK | øre
+en | minor | PLN | grosz | groszy
+en | minor | RON | ban | bani
+en | minor | RSD | para
+en | minor | SEK | öre
+en | minor | TRY | kurus
+en | minor | UAH | kopiyka | kopiyky
+en | minor | AED | fils
+en | minor | BHD | fils
+en | minor | ILS | agora | agorot
+en | minor | JOD | piastre | piastres
+en | minor | KWD | fils
+en | minor | LBP | piastre | piastres
+en | minor | OMR | baisa
+en | minor | QAR | dirham | dirhams
+en | minor | SAR | halala | halalas
+en | minor | CAD | cent | cents
+en | minor | CRC | céntimo | céntimos
+en | minor | DOP | centavo | centavos
+en | minor | GTQ | centavo | centavos
+en | minor | HNL | centavo | centavos
+en | minor | JMD | cent | cents
+en | minor | MXN | centavo | centavos
+en | minor | NIO | centavo | centavos
+en | minor | PAB | centésimo | centésimos
+en | minor | USD | cent | cents
+en | minor | AUD | cent | cents
+en | minor | FJD | cent | cents
+en | minor | NZD | cent | cents
+en | minor | ARS | centavo | centavos
+en | minor | BOB | centavo | centavos
+en | minor | BRL | centavo | centavos
+en | minor | COP | centavo | centavos
+en | minor | PEN | céntimo | céntimos
+en | minor | PYG | céntimo | céntimos
+en | minor | UYU | centésimo | centésimos
+en | minor | VES | céntimo | céntimos
+
+de | minor | EUR | Cent
+de | minor | USD | Cent
+de | minor | CHF | Rappen
+de | minor | GBP | Penny | Pence
+de | minor | AUD | Cent
+de | minor | CAD | Cent
+de | minor | PLN | Groszy
+de | minor | CZK | Heller
+es | minor | EUR | céntimo | céntimos
+es | minor | USD | centavo | centavos
+es | minor | MXN | centavo | centavos
+es | minor | ARS | centavo | centavos
+es | minor | COP | centavo | centavos
+es | minor | BRL | centavo | centavos
+es | minor | GBP | penique | peniques
+es | minor | PEN | céntimo | céntimos
+fr | minor | EUR | centime | centimes
+fr | minor | USD | cent | cents
+fr | minor | CAD | cent | cents
+fr | minor | CHF | centime | centimes
+fr | minor | GBP | penny | pence
+pt | minor | BRL | centavo | centavos
+pt | minor | EUR | cêntimo | cêntimos
+pt | minor | USD | centavo | centavos
+pt | minor | GBP | penny | pence
+it | minor | EUR | centesimo | centesimi
+it | minor | USD | centesimo | centesimi
+it | minor | CHF | centesimo | centesimi
+it | minor | GBP | penny | pence
+nl | minor | EUR | cent
+nl | minor | USD | cent
+nl | minor | GBP | penny | pence
+
+en | abbreviation | lol | laughing out loud
+en | abbreviation | rofl | rolling on the floor laughing
+en | abbreviation | brb | be right back
+en | abbreviation | bbl | be back later
+en | abbreviation | bbs | be back soon
+en | abbreviation | omg | oh my god
+en | abbreviation | omw | on my way
+en | abbreviation | btw | by the way
+en | abbreviation | fyi | for your information
+en | abbreviation | ttyl | talk to you later
+en | abbreviation | tyt | take your time
+en | abbreviation | idk | I don't know
+en | abbreviation | idc | I don't care
+en | abbreviation | imo | in my opinion
+en | abbreviation | imho | in my humble opinion
+en | abbreviation | thx | thanks
+en | abbreviation | ty | thank you
+en | abbreviation | tyvm | thank you very much
+en | abbreviation | np | no problem
+en | abbreviation | yw | you're welcome
+en | abbreviation | pls | please
+en | abbreviation | plz | please
+en | abbreviation | sry | sorry
+en | abbreviation | afaik | as far as I know
+en | abbreviation | smh | shaking my head
+en | abbreviation | tbh | to be honest
+en | abbreviation | fomo | fear of missing out
+en | abbreviation | gtg | got to go
+en | abbreviation | g2g | got to go
+en | abbreviation | irl | in real life
+en | abbreviation | rn | right now
+en | abbreviation | fr | for real
+en | abbreviation | cmon | come on
+en | abbreviation | gg | good game
+en | abbreviation | ggwp | good game well played
+en | abbreviation | glhf | good luck have fun
+en | abbreviation | afk | away from keyboard
+en | abbreviation | ez | easy
+en | abbreviation | noob | newbie
+en | abbreviation | kekw | kek double u
+en | abbreviation | omegalul | omega lol
+en | abbreviation | w | dub
+en | abbreviation | l | el
+en | abbreviation | dc | d c
+en | abbreviation | ig | in game
+en | abbreviation | yt | youtube
+en | abbreviation | twf | then we fight
+en | abbreviation | os | o s
+en | abbreviation | cpu | c p u
+en | abbreviation | gpu | g p u
+
+de | abbreviation | vlt | vielleicht
+de | abbreviation | ka | keine Ahnung
+de | abbreviation | kp | kein Plan
+de | abbreviation | kb | kein Bock
+de | abbreviation | hdl | hab dich lieb
+de | abbreviation | mfg | mit freundlichen Grüßen
+de | abbreviation | vllt | vielleicht
+de | abbreviation | bzw | beziehungsweise
+de | abbreviation | wmd | was machst du
+de | abbreviation | iwie | irgendwie
+de | abbreviation | iwas | irgendwas
+de | abbreviation | eig | eigentlich
+es | abbreviation | xq | porque
+es | abbreviation | pq | porque
+es | abbreviation | tqm | te quiero mucho
+es | abbreviation | tmb | también
+es | abbreviation | tb | también
+es | abbreviation | xfa | por favor
+es | abbreviation | dnd | dónde
+es | abbreviation | grax | gracias
+es | abbreviation | bn | bien
+fr | abbreviation | mdr | mort de rire
+fr | abbreviation | ptdr | pété de rire
+fr | abbreviation | jsp | je sais pas
+fr | abbreviation | stp | s'il te plaît
+fr | abbreviation | svp | s'il vous plaît
+fr | abbreviation | bcp | beaucoup
+fr | abbreviation | tkt | t'inquiète
+fr | abbreviation | pk | pourquoi
+fr | abbreviation | pcq | parce que
+fr | abbreviation | bjr | bonjour
+fr | abbreviation | slt | salut
+fr | abbreviation | dsl | désolé
+fr | abbreviation | cad | c'est-à-dire
+pt | abbreviation | vc | você
+pt | abbreviation | vcs | vocês
+pt | abbreviation | pq | porque
+pt | abbreviation | blz | beleza
+pt | abbreviation | vlw | valeu
+pt | abbreviation | tmj | tamo junto
+pt | abbreviation | obg | obrigado
+pt | abbreviation | tb | também
+pt | abbreviation | tbm | também
+pt | abbreviation | msm | mesmo
+pt | abbreviation | mds | meu Deus
+pt | abbreviation | sdds | saudades
+pt | abbreviation | pfv | por favor
+it | abbreviation | cmq | comunque
+it | abbreviation | nn | non
+it | abbreviation | xke | perché
+it | abbreviation | tvb | ti voglio bene
+it | abbreviation | grz | grazie
+it | abbreviation | qlc | qualcosa
+it | abbreviation | pls | per favore
+nl | abbreviation | idd | inderdaad
+nl | abbreviation | iig | in ieder geval
+nl | abbreviation | ff | even
+nl | abbreviation | mss | misschien
+nl | abbreviation | gwn | gewoon
+nl | abbreviation | wrm | waarom
+nl | abbreviation | sws | sowieso
+ja | abbreviation | www | 笑
+ja | abbreviation | ww | 笑
+ja | abbreviation | w | 笑
+ja | abbreviation | 草 | 笑
+ja | abbreviation | おつ | お疲れ様
+ja | abbreviation | うぽつ | アップロードお疲れ様
+
+en | dot | version | point
+de | dot | version | Punkt
+es | dot | version | punto
+fr | dot | version | point
+pt | dot | version | ponto
+it | dot | version | punto
+nl | dot | version | punt
+sv | dot | version | punkt
+da | dot | version | punktum
+no | dot | version | punktum
+fi | dot | version | piste
+pl | dot | version | kropka
+cs | dot | version | tečka
+sk | dot | version | bodka
+hu | dot | version | pont
+ro | dot | version | punct
+tr | dot | version | nokta
+ru | dot | version | точка
+uk | dot | version | крапка
+bg | dot | version | точка
+el | dot | version | τελεία
+vi | dot | version | chấm
+id | dot | version | titik
+
+de | feminine | currencies | SEK NOK DKK CZK ISK INR PKR LKR NPR IDR TRY UAH
+es | feminine | currencies | GBP EGP SEK NOK DKK CZK ISK INR PKR IDR TRY UAH
+fr | feminine | currencies | GBP EGP SEK NOK DKK CZK ISK INR PKR IDR TRY UAH
+it | feminine | currencies | GBP EGP SEK NOK DKK CZK ISK INR PKR IDR TRY UAH
+pt | feminine | currencies | GBP EGP SEK NOK DKK CZK ISK INR PKR IDR TRY UAH
+ru | feminine | currencies | UAH SEK NOK DKK CZK ISK JPY TRY INR PKR IDR
+uk | feminine | currencies | UAH SEK NOK DKK CZK ISK JPY TRY INR PKR IDR
+pl | feminine | currencies | UAH SEK NOK DKK CZK ISK INR PKR IDR TRY
+cs | feminine | currencies | CZK SEK NOK DKK ISK UAH INR PKR IDR TRY
+sk | feminine | currencies | CZK SEK NOK DKK ISK UAH INR PKR IDR TRY
+zh | percent | sign | 百分之{0}
+yue | percent | sign | 百分之{0}
+ko | percent | sign | {0} 퍼센트
+vi | percent | sign | {0} phần trăm
+ar | percent | sign | {0} بالمئة
+ml | percent | sign | {0} ശതമാനം
+ga | percent | sign | {0} faoin gcéad
+
+es | millions | word | de
+pt | millions | word | de
+it | millions | word | di
+fr | millions | word | de | d'
+ca | millions | word | de | d'

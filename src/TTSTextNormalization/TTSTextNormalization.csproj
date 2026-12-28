@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net11.0;net10.0</TargetFrameworks>
+    <IsPackable>true</IsPackable>
+    <IsAotCompatible>true</IsAotCompatible>
+    <PackageId>Agash.TTSTextNormalization</PackageId>
+    <Title>TTSTextNormalization</Title>
+    <Description>Makes chat messages, donations and alerts readable for a speech engine: emojis, money, numbers, ordinals, links and chat abbreviations become words, in over 90 languages. No dependencies, Native AOT compatible.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DotNet.ReproducibleBuilds" PrivateAssets="all" />
+    <PackageReference Include="MinVer" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource
+      Include="Data/*.br"
+      LogicalName="%(Filename)%(Extension)"
+      WithCulture="false"
+    />
+    <None Include="THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="" />
+  </ItemGroup>
+</Project>
