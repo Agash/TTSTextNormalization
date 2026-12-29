@@ -154,5 +154,7 @@ internal readonly record struct WrittenNumber(
         || (value == ' ' && char.IsWhiteSpace(group))
         || value == group;
 
+    // Of digits that were found first: their count tells thousands from fractions and versions, and a partial parse
+    // (INumberBase.TryParsePartial) would give the value without it.
     private static long Number(string digits) => long.Parse(digits, CultureInfo.InvariantCulture);
 }

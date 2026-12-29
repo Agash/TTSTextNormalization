@@ -20,6 +20,7 @@ internal static class CharacterCleanup
         }
 
         StringBuilder result = new(text.Length);
+        // Half a surrogate pair comes out as U+FFFD, which is dropped, so the text needs no check before.
         foreach (Rune rune in text.EnumerateRunes())
         {
             Append(result, rune);

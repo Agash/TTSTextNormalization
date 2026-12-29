@@ -61,6 +61,11 @@ public sealed class TextNormalizerTests
     public void Normalize_OddCharacters_AreTidied(string text, string expected) =>
         AssertNormalized("en", text, expected);
 
+    // Not a DataRow: an attribute's text is stored as UTF-8, which has no half pairs.
+    [TestMethod]
+    public void Normalize_HalfASurrogatePair_IsDropped() =>
+        AssertNormalized("en", "a\uD83Db c\uDE00", "ab c");
+
     [TestMethod]
     [DataRow("What??? No!!! Wait......", "What? No! Wait.")]
     [DataRow("Really!?!?", "Really!?!?")]
